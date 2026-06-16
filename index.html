@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee shop web-page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .logo img{
+            width: 100px; 
+            height: 100px;
+            object-fit: cover;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 15px;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 60px;
+        }
+        button{
+            width: 70px;
+            height: 30px;
+            border: 1px solid black;
+            background-color: brown;
+        }
+        .hero{
+             width:90%;
+             min-height:85vh;
+             margin:auto;
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+        }
+        .image{
+            width: 50%;
+        }
+        .image h1{
+           font-size:70px;
+           margin-bottom:10px;
+        }
+        .hero-content p{
+         font-size:35px;
+         color:#d4d4d4;
+         margin-bottom:20px;
+         line-height:1.8;
+         max-width:500px;
+        }
+        .imge{
+          width:40%;
+          text-align:center;
+        }
+        .imge img{
+    width:400px;
+    max-width:100%;
+    border-radius:50%;
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="image/download (15).png" alt="Logo">
+        </div>
+        <ul>
+            <li>Home</li>
+            <li>Menu</li>
+            <li>About Us</li>
+            <li>Contact Us</li>
+            <i class="fa-solid fa-magnifying-glass" style="color: rgb(8, 8, 8);"></i>
+            <button><i class="fa-regular fa-circle-user" style="color: rgb(8, 8, 8);"></i>LOGIN</button>
+        </ul>
+    </nav>
+    <section class="hero">
+        <div class="image">
+        <h1>Your Daily Dose of Energy & Flavor</h1>
+        <p>From smooth espresso to signature lattes,<br> discover the perfect cup crafted just for you.</p>
+        <div class="but">
+            <button>Try Our Specials</button>
+            <button>Order Online</button>
+        </div>
+        </div>
+        <div class="imge">
+            <img src="image/Image1.png" alt="cover1">
+        </div>
+    </section>
+</body>
+</html>
